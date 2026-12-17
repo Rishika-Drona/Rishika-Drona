@@ -1,0 +1,25 @@
+{
+  "username": "Rishika-Drona",
+  "name": "RISHIKA",
+  "role": "AI/ML Enthusiast",
+  "location": "California",
+  "about": [
+    { "message": "Working on a Meta bug fix", "date": "today" },
+    { "message": "Building Clari, a fact-checking app", "date": "this week" },
+    { "message": "Building a paper-trading workspace", "date": "Dec 2026" },
+    { "message": "Shipped a self-healing RAG pipeline", "date": "Sep 2026" },
+    { "message": "Launched my portfolio site", "date": "Sep 2026" }
+  ],
+  "stack": ["Python", "TypeScript", "JavaScript", "React", "Expo", "FastAPI", "Claude", "Hugging Face", "pandas", "NumPy", "scikit-learn", "Jupyter", "PostgreSQL", "Docker", "Git", "Vite"],
+  "projects": [
+    { "name": "clari", "url": "https://github.com/Rishika-Drona/clari", "description": "Multilingual fact-checking app that checks the claims in messages, links and voice notes.", "language": "TypeScript", "tags": ["mobile", "ai", "fact-check"] },
+    { "name": "Self-Healing-RAG-Pipeline", "url": "https://github.com/Rishika-Drona/Self-Healing-RAG-Pipeline", "description": "A RAG pipeline that spots weakly supported answers and repairs them before replying.", "language": "Python", "tags": ["rag", "llm"] },
+    { "name": "trading", "url": "https://github.com/Rishika-Drona/trading", "description": "Personal day-trading workspace, paper trading by default.", "language": "", "tags": ["trading", "agents"] },
+    { "name": "rd-portfolio", "url": "https://github.com/Rishika-Drona/rd-portfolio", "description": "My personal portfolio site, built with React and Vite.", "language": "JavaScript", "tags": ["react", "portfolio"] }
+  ],
+  "links": {
+    "github": "https://github.com/Rishika-Drona",
+    "linkedin": "https://www.linkedin.com/in/rishika-drona",
+    "email": "rishikadrona01@gmail.com"
+  }
+}
