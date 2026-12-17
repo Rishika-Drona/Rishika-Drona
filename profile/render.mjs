@@ -108,6 +108,7 @@ function findIcon(name) {
 const LINE_ICONS = {
   linkedin: `<rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-6M11.5 13c0-1.7 1-2.6 2.4-2.6s2.1.9 2.1 2.6v3.5"/>`,
   email: `<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 6.5 9-6.5"/>`,
+  website: `<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.8 6 3.8 9.5s-1.2 6.7-3.8 9.5M12 2.5C9.4 5.3 8.2 8.5 8.2 12s1.2 6.7 3.8 9.5"/>`,
   generic: `<path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/>`,
 };
 
@@ -487,9 +488,11 @@ for (const [i, p] of projects.entries()) {
 // 8. Links
 const L = config.links ?? {};
 const linkDefs = [
+  ['website', 'Portfolio', L.website],
   ['instagram', 'Instagram', L.instagram],
   ['github', 'GitHub', L.github ?? `https://github.com/${user}`],
   ['linkedin', 'LinkedIn', L.linkedin],
+  ['orcid', 'ORCID', L.orcid],
   ['email', 'Email', L.email ? `mailto:${L.email}` : null],
 ].filter(([, , url]) => url);
 for (const [key, label, url] of linkDefs) {
@@ -545,7 +548,7 @@ ${pic('projects', 'Projects', '100%')}
 
 ${projects.map((p, i) => link(p.url, pic(`project-${i + 1}`, `${p.name}: ${p.description}`, '49%'))).reduce((acc, cur, i) => acc + (i % 2 ? ' ' : i ? '\n\n' : '') + cur, '')}
 
-${linkDefs.map(([key, label, url]) => link(url, pic(`link-${key}`, label, '23%'))).join(' ')}
+${linkDefs.map(([key, label, url]) => link(url, pic(`link-${key}`, label, `${Math.min(23, Math.floor(96 / linkDefs.length))}%`))).join(' ')}
 
 ${pic('footer', 'git push origin main. Everything up-to-date.', '100%')}
 
