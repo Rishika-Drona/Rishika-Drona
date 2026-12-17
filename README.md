@@ -22,17 +22,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-dark.svg" alt="GitHub stats: 486 commits, 37 PRs, 12 issues, 24 stars, 27 repos" width="49%">
+  <img src="profile/cards/stats-dark.svg" alt="GitHub stats: 5 commits, 1 PRs, 0 issues, 0 stars, 24 repos" width="49%">
 </picture> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-dark.svg" alt="Languages: Python 52%, Jupyter Notebook 23%, JavaScript 12%, HTML 6%, CSS 4%, Other 3%" width="49%">
+  <img src="profile/cards/languages-dark.svg" alt="Languages: Jupyter Notebook 96%, Python 3%, JavaScript 1%" width="49%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-dark.svg" alt="854 contributions in the last year, longest streak 22 days" width="100%">
+  <img src="profile/cards/streak-dark.svg" alt="8 contributions in the last year, longest streak 2 days" width="100%">
 </picture>
 
 <picture>
