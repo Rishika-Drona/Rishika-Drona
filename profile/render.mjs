@@ -423,7 +423,7 @@ function streaks(days) {
 const fmt = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const cal = data.calendar;
 const st = streaks(cal.days);
-cards.streak = await card({ w: 1280, h: 300, D: 14, title: `${cal.total} contributions in the last year. Longest streak ${st.longest.len} days, current streak ${st.current} days.`, sample: isSample }, (t, ctx) => {
+cards.streak = await card({ w: 1280, h: 300, D: 14, title: `${cal.total} contributions in the last year. Longest streak ${st.longest.len} ${st.longest.len === 1 ? 'day' : 'days'}, current streak ${st.current} ${st.current === 1 ? 'day' : 'days'}.`, sample: isSample }, (t, ctx) => {
   const parts = [cardHeading(ctx, t, 40, 46, '$ git streak')];
   const s = 13, step = 15.5, x0 = 40, y0 = 96;
   const first = new Date(cal.days[0].date + 'T00:00:00Z').getUTCDay();
